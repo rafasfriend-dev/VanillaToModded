@@ -2,7 +2,7 @@
   "dinoMappings": [
     {
       "fromClass": "/Game/ASA/Dinos/Chameleon/Chameleon_Character_BP.Chameleon_Character_BP",
-      "toClass": "/EnigmaNoExpire/Chameleon_NoExpire_BP.Chameleon_NoExpire_BP"
+      "toClass": "/LosCavernicolasGaming/Creatures/Enigmasaur/Chameleon_Character_BP_Child.Chameleon_Character_BP_Child"
     }
   ]
 }
